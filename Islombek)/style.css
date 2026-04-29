@@ -1,0 +1,172 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(45deg, #4CAF50, #2E7D32);
+    border-radius: 10PX;
+    padding: 30px;
+}
+
+form label {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+form input,
+textarea {
+    padding: 11px;
+    margin: 14px 0px;
+}
+
+form button {
+    background-color: #276b29;
+    color: white;
+    border: none;
+    padding: 11px;
+    border-radius: 10px;
+    transition: all 0.3s;
+}
+
+form button:hover {
+    background-color: white;
+    color: black;
+}
+
+form h1 {
+    color: white;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    padding: 40px;
+}
+
+.table-container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: linear-gradient(45deg, #4CAF50, #2E7D32);
+    color: white;
+}
+
+thead th {
+    padding: 15px;
+    text-align: left;
+    font-size: 16px;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tbody tr:hover {
+    background: #e8f5e9;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+.status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 13px;
+}
+
+.active {
+    background: #4CAF50;
+}
+
+.inactive {
+    background: #f44336;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(45deg, #2196F3, #0D47A1);
+    padding: 0 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    height: 60px;
+}
+
+.nav-list li {
+    margin-right: 25px;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 8px 12px;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+.nav-list li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Active menu */
+.nav-list li a.active {
+    background: white;
+    color: #0D47A1;
+}
+
+/* Right side button */
+.nav-right {
+    margin-left: auto;
+}
+
+.btn {
+    background: #FF9800;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e68900;
+}
